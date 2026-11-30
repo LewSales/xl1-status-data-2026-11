@@ -1,44 +1,44 @@
 {
   "schema": 1,
   "label": "windows",
-  "generatedAt": "2026-11-30T05:14:18.893Z",
+  "generatedAt": "2026-11-30T05:19:19.260Z",
   "status": "degraded",
   "problemCount": 2,
   "standing": {
     "ok": true,
     "source": "https://oxyon.io/api/xl1/v1/sequence/producer/2152e6aec996742fb6e52ae1aad87bd44f2ccc91",
-    "generatedAt": "2026-11-30T05:14:01.050Z",
+    "generatedAt": "2026-11-30T05:19:01.043Z",
     "isProducer": true,
     "windows": {
       "1h": {
         "blocks": 53,
-        "total": 290,
-        "sharePercent": 18.28,
+        "total": 293,
+        "sharePercent": 18.09,
         "rank": 5,
         "of": 5
       },
       "24h": {
-        "blocks": 1219,
+        "blocks": 1218,
         "total": 6611,
-        "sharePercent": 18.44,
+        "sharePercent": 18.42,
         "rank": 5,
         "of": 5
       },
       "7d": {
-        "blocks": 5383,
-        "total": 32609,
+        "blocks": 5387,
+        "total": 32633,
         "sharePercent": 16.51,
         "rank": 5,
         "of": 5
       }
     },
     "lastWin": {
-      "n": 832365,
-      "at": "2026-11-30T05:13:13.445Z"
+      "n": 832387,
+      "at": "2026-11-30T05:17:59.690Z"
     },
-    "meanGapMs": 69577,
+    "meanGapMs": 69590,
     "streak": 0,
-    "polledAt": "2026-11-30T05:14:01.060Z"
+    "polledAt": "2026-11-30T05:19:01.070Z"
   },
   "software": {
     "cli": "5.8.4",
@@ -53,18 +53,18 @@
     "platform": "windows",
     "uptimeHours": 328,
     "cpuCount": 16,
-    "cpuPercent": 73,
+    "cpuPercent": 76,
     "load1": null,
     "cpuTempC": null,
     "throttle": null,
-    "memoryPercent": 76,
+    "memoryPercent": 77,
     "swapPercent": 0,
     "diskPercent": 93,
     "os": {
       "updates": 1,
       "securityUpdates": 0,
       "rebootRequired": true,
-      "checkedHoursAgo": 0.1
+      "checkedHoursAgo": 0.2
     }
   },
   "onThisHost": [
@@ -113,8 +113,8 @@
     "network": "sequence",
     "networkName": "Sequence",
     "chainId": "4b43a753c8024c0e5000e8ac948ac0063ac624bc",
-    "currentBlock": 832367,
-    "finalizedBlock": 832367,
+    "currentBlock": 832390,
+    "finalizedBlock": 832390,
     "finalizationLag": 0,
     "explorerUrl": "https://explore.xyo.network/xl1/sequence"
   },
@@ -125,23 +125,23 @@
     "producers": 8,
     "sharePercent": 18.6,
     "blocks": {
-      "total": 47459,
-      "today": 1132,
-      "week": 5271,
-      "day24h": 1215,
+      "total": 47463,
+      "today": 1136,
+      "week": 5275,
+      "day24h": 1214,
       "day24hComplete": true
     },
-    "lastBlock": 832365,
-    "lastBlockUrl": "https://explore.xyo.network/xl1/sequence/block/number/832365",
-    "blocksSinceLast": 2,
-    "rewardXl1": "2,373,062.1142",
+    "lastBlock": 832387,
+    "lastBlockUrl": "https://explore.xyo.network/xl1/sequence/block/number/832387",
+    "blocksSinceLast": 3,
+    "rewardXl1": "2,373,262.1163",
     "rewardAddressUrl": "https://explore.xyo.network/xl1/sequence/address/2152e6aec996742fb6e52ae1aad87bd44f2ccc91"
   },
   "network": {
     "observed": {
-      "blocks": 255115,
+      "blocks": 255138,
       "fromBlock": 577263,
-      "toBlock": 832367,
+      "toBlock": 832390,
       "since": "2026-08-30T19:02:45.136Z",
       "behind": 0,
       "daysStored": 35,
@@ -150,7 +150,7 @@
     },
     "concentration": {
       "producers": 8,
-      "blocks": 255115,
+      "blocks": 255138,
       "leaderShare": 19.27,
       "top3Share": 55.69,
       "nakamoto": 3,
@@ -158,7 +158,7 @@
       "evenShare": 12.5
     },
     "blockTime": {
-      "samples": 249570,
+      "samples": 249593,
       "meanSeconds": 30.29,
       "medianSeconds": 20,
       "p90Seconds": 60,
@@ -196,14 +196,14 @@
         900
       ],
       "buckets": [
-        16929,
-        62231,
+        16937,
+        62239,
         24298,
-        13832,
-        11145,
+        13834,
+        11146,
         9623,
-        8974,
-        11709,
+        8976,
+        11711,
         8370,
         7649,
         10882,
@@ -234,7 +234,7 @@
       {
         "address": "ca08120874f071739d932b24da41cc13299123b3",
         "label": "LewSales-pi3",
-        "blocks": 49168,
+        "blocks": 49172,
         "sharePercent": 19.27,
         "rank": 1,
         "isSelf": false,
@@ -243,7 +243,7 @@
       {
         "address": "2152e6aec996742fb6e52ae1aad87bd44f2ccc91",
         "label": "LewSales-2",
-        "blocks": 47459,
+        "blocks": 47463,
         "sharePercent": 18.6,
         "rank": 2,
         "isSelf": true,
@@ -251,7 +251,7 @@
       },
       {
         "address": "81b835c16e6da6152b4d9ebd7e55162f762767a1",
-        "blocks": 45457,
+        "blocks": 45462,
         "sharePercent": 17.82,
         "rank": 3,
         "isSelf": false,
@@ -259,7 +259,7 @@
       },
       {
         "address": "8a499c81cb6a8106933f66a6cfdd6ea6439575e3",
-        "blocks": 44995,
+        "blocks": 45000,
         "sharePercent": 17.64,
         "rank": 4,
         "isSelf": false,
@@ -267,7 +267,7 @@
       },
       {
         "address": "7ac8355c0ed1b6404da1ce7fe87a23394bab8056",
-        "blocks": 44219,
+        "blocks": 44224,
         "sharePercent": 17.33,
         "rank": 5,
         "isSelf": false,
@@ -292,7 +292,7 @@
       {
         "address": "30251291ac55017d90a3c892ab5604bdacf9bcde",
         "blocks": 6187,
-        "sharePercent": 2.43,
+        "sharePercent": 2.42,
         "rank": 8,
         "isSelf": false,
         "url": "https://explore.xyo.network/xl1/sequence/address/30251291ac55017d90a3c892ab5604bdacf9bcde"
@@ -302,8 +302,8 @@
   },
   "race": {
     "windowSeconds": 3600,
-    "built": 688,
-    "retries": 117,
+    "built": 719,
+    "retries": 114,
     "lost": {
       "txAlreadyFinalized": 33,
       "behindFinalizedHead": 1,
@@ -316,12 +316,12 @@
       {
         "label": "Latency",
         "value": 100,
-        "why": "cycle p50 196ms vs a 1000ms budget"
+        "why": "cycle p50 186ms vs a 1000ms budget"
       },
       {
         "label": "Race health",
         "value": 95,
-        "why": "34 of 688 builds rejected locally"
+        "why": "34 of 719 builds rejected locally"
       },
       {
         "label": "Win rate",
@@ -341,20 +341,20 @@
   },
   "latency": {
     "headFetchMinMs": 0,
-    "headFetchP50Ms": 0,
-    "headFetchP95Ms": 139,
-    "cycleP50Ms": 196,
-    "cycleP95Ms": 463,
+    "headFetchP50Ms": 1,
+    "headFetchP95Ms": 126,
+    "cycleP50Ms": 186,
+    "cycleP95Ms": 462,
     "stages": {
-      "headFetch": 0,
-      "blockProduction": 185,
+      "headFetch": 1,
+      "blockProduction": 177,
       "mempoolTx": 126,
-      "mempoolBlocks": 143,
-      "submit": 166,
+      "mempoolBlocks": 144,
+      "submit": 165,
       "timePayload": 80,
       "rewardTransfers": 0
     },
-    "samples": 321220
+    "samples": 321678
   },
   "clock": {
     "synced": true,
@@ -10917,8 +10917,8 @@
     "daily": [
       {
         "day": "2026-10-31",
-        "blocks": 489,
-        "earned": 24450.0391
+        "blocks": 487,
+        "earned": 24350.0389
       },
       {
         "day": "2026-11-01",
@@ -11067,8 +11067,8 @@
       },
       {
         "day": "2026-11-30",
-        "blocks": 262,
-        "earned": 13100.1187
+        "blocks": 266,
+        "earned": 13300.1203
       }
     ],
     "retainDays": 30
@@ -12248,9 +12248,9 @@
       {
         "t": 1796014800000,
         "observed": true,
-        "chainBlocks": 47,
-        "wins": 8,
-        "sharePercent": 17
+        "chainBlocks": 68,
+        "wins": 12,
+        "sharePercent": 17.6
       }
     ],
     "observedHours": 169,
@@ -12267,16 +12267,16 @@
       {
         "address": "8a499c81cb6a8106933f66a6cfdd6ea6439575e3",
         "url": "https://explore.xyo.network/xl1/sequence/address/8a499c81cb6a8106933f66a6cfdd6ea6439575e3",
-        "blocks": 7112,
+        "blocks": 7117,
         "previousBlocks": 4160,
         "sharePercent": 22.26,
         "previousSharePercent": 17.94,
-        "deltaPercent": 4.32
+        "deltaPercent": 4.31
       },
       {
         "address": "81b835c16e6da6152b4d9ebd7e55162f762767a1",
         "url": "https://explore.xyo.network/xl1/sequence/address/81b835c16e6da6152b4d9ebd7e55162f762767a1",
-        "blocks": 7127,
+        "blocks": 7132,
         "previousBlocks": 4253,
         "sharePercent": 22.3,
         "previousSharePercent": 18.34,
@@ -12285,7 +12285,7 @@
       {
         "address": "7ac8355c0ed1b6404da1ce7fe87a23394bab8056",
         "url": "https://explore.xyo.network/xl1/sequence/address/7ac8355c0ed1b6404da1ce7fe87a23394bab8056",
-        "blocks": 7066,
+        "blocks": 7071,
         "previousBlocks": 4294,
         "sharePercent": 22.11,
         "previousSharePercent": 18.52,
@@ -12295,7 +12295,7 @@
         "address": "ca08120874f071739d932b24da41cc13299123b3",
         "label": "LewSales-pi3",
         "url": "https://explore.xyo.network/xl1/sequence/address/ca08120874f071739d932b24da41cc13299123b3",
-        "blocks": 5379,
+        "blocks": 5383,
         "previousBlocks": 5245,
         "sharePercent": 16.83,
         "previousSharePercent": 22.62,
@@ -12305,7 +12305,7 @@
         "address": "2152e6aec996742fb6e52ae1aad87bd44f2ccc91",
         "label": "LewSales-2",
         "url": "https://explore.xyo.network/xl1/sequence/address/2152e6aec996742fb6e52ae1aad87bd44f2ccc91",
-        "blocks": 5271,
+        "blocks": 5275,
         "previousBlocks": 5235,
         "sharePercent": 16.5,
         "previousSharePercent": 22.58,
@@ -12321,8 +12321,8 @@
   "price": {
     "marketNote": "These are sequence balances — the test network — so they are not the traded asset. The price above is real XL1; this balance is not.",
     "currency": "usd",
-    "value": 0.00012048,
-    "change24h": -0.31,
+    "value": 0.00012057,
+    "change24h": -0.34,
     "id": "xl1"
   },
   "rewards": {
@@ -12330,19 +12330,19 @@
     "perBlock": {
       "xl1": "50",
       "source": "recorded",
-      "block": 832365,
+      "block": 832387,
       "ofTotalXl1": "500"
     },
     "nextStep": {
       "atBlock": 1000000,
-      "blocksAway": 167633,
+      "blocksAway": 167610,
       "xl1": "47.5",
       "basis": "protocol schedule (xl1-cli 5.6.2); Sequence history has not always followed it",
       "status": "projection"
     },
     "recorded": {
-      "xl1": "1838900",
-      "blocks": 36778,
+      "xl1": "1839100",
+      "blocks": 36782,
       "since": 669331
     },
     "inScanRecorded": {
@@ -12355,10 +12355,10 @@
       "discrepancy": "history found 10681 own blocks where the live scan counted 10683"
     },
     "fees": {
-      "xl1": "6.3531528"
+      "xl1": "6.3552756"
     },
     "earned": {
-      "xl1": "2372950",
+      "xl1": "2373150",
       "scope": "since scanning began",
       "from": 577263,
       "recordedShare": 100
@@ -12377,15 +12377,15 @@
       }
     },
     "lifetime": {
-      "blocks": 47459,
-      "liveCounterBlocks": 47461,
-      "earnedXl1": "2372950",
-      "recordedXl1": "2372950",
-      "feesXl1": "7.0398169",
+      "blocks": 47463,
+      "liveCounterBlocks": 47465,
+      "earnedXl1": "2373150",
+      "recordedXl1": "2373150",
+      "feesXl1": "7.0419397",
       "unrecordedBlocks": 0,
       "firstBlock": 580121,
       "basis": "chain records from block 1",
-      "attributedXl1": "2372950"
+      "attributedXl1": "2373150"
     },
     "evidence": {
       "blockFile": "https://blocks.sequence.xyo.space/block/number/{n}.json",
