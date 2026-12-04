@@ -1,44 +1,44 @@
 {
   "schema": 1,
   "label": "windows",
-  "generatedAt": "2026-12-04T17:19:17.601Z",
+  "generatedAt": "2026-12-04T17:24:17.471Z",
   "status": "degraded",
   "problemCount": 1,
   "standing": {
     "ok": true,
     "source": "https://oxyon.io/api/xl1/v1/sequence/producer/2152e6aec996742fb6e52ae1aad87bd44f2ccc91",
-    "generatedAt": "2026-12-04T17:19:08.621Z",
+    "generatedAt": "2026-12-04T17:24:08.615Z",
     "isProducer": true,
     "windows": {
       "1h": {
-        "blocks": 39,
-        "total": 215,
-        "sharePercent": 18.14,
-        "rank": 5,
+        "blocks": 40,
+        "total": 216,
+        "sharePercent": 18.52,
+        "rank": 4,
         "of": 5
       },
       "24h": {
-        "blocks": 1080,
-        "total": 5833,
+        "blocks": 1082,
+        "total": 5841,
         "sharePercent": 18.52,
         "rank": 5,
         "of": 5
       },
       "7d": {
-        "blocks": 8091,
-        "total": 43433,
+        "blocks": 8095,
+        "total": 43454,
         "sharePercent": 18.63,
         "rank": 5,
         "of": 5
       }
     },
     "lastWin": {
-      "n": 860272,
-      "at": "2026-12-04T17:18:13.561Z"
+      "n": 860295,
+      "at": "2026-12-04T17:23:58.299Z"
     },
-    "meanGapMs": 77994,
-    "streak": 0,
-    "polledAt": "2026-12-04T17:19:08.624Z"
+    "meanGapMs": 78175,
+    "streak": 1,
+    "polledAt": "2026-12-04T17:24:08.618Z"
   },
   "software": {
     "cli": "5.8.6",
@@ -53,18 +53,18 @@
     "platform": "windows",
     "uptimeHours": 436,
     "cpuCount": 16,
-    "cpuPercent": 32,
+    "cpuPercent": 31,
     "load1": null,
     "cpuTempC": null,
     "throttle": null,
-    "memoryPercent": 86,
+    "memoryPercent": 87,
     "swapPercent": 0,
     "diskPercent": 95,
     "os": {
       "updates": 1,
       "securityUpdates": 0,
       "rebootRequired": true,
-      "checkedHoursAgo": 0.1
+      "checkedHoursAgo": 0.2
     }
   },
   "onThisHost": [
@@ -113,8 +113,8 @@
     "network": "sequence",
     "networkName": "Sequence",
     "chainId": "4b43a753c8024c0e5000e8ac948ac0063ac624bc",
-    "currentBlock": 860274,
-    "finalizedBlock": 860274,
+    "currentBlock": 860294,
+    "finalizedBlock": 860294,
     "finalizationLag": 0,
     "explorerUrl": "https://explore.xyo.network/xl1/sequence"
   },
@@ -125,23 +125,23 @@
     "producers": 8,
     "sharePercent": 18.61,
     "blocks": {
-      "total": 52661,
-      "today": 496,
-      "week": 7609,
-      "day24h": 1077,
+      "total": 52664,
+      "today": 499,
+      "week": 7612,
+      "day24h": 1079,
       "day24hComplete": true
     },
-    "lastBlock": 860272,
-    "lastBlockUrl": "https://explore.xyo.network/xl1/sequence/block/number/860272",
-    "blocksSinceLast": 2,
-    "rewardXl1": "2,633,164.6148",
+    "lastBlock": 860289,
+    "lastBlockUrl": "https://explore.xyo.network/xl1/sequence/block/number/860289",
+    "blocksSinceLast": 5,
+    "rewardXl1": "2,633,314.6160",
     "rewardAddressUrl": "https://explore.xyo.network/xl1/sequence/address/2152e6aec996742fb6e52ae1aad87bd44f2ccc91"
   },
   "network": {
     "observed": {
-      "blocks": 283022,
+      "blocks": 283042,
       "fromBlock": 577263,
-      "toBlock": 860274,
+      "toBlock": 860294,
       "since": "2026-08-30T19:02:45.136Z",
       "behind": 0,
       "daysStored": 35,
@@ -150,7 +150,7 @@
     },
     "concentration": {
       "producers": 8,
-      "blocks": 283022,
+      "blocks": 283042,
       "leaderShare": 19.24,
       "top3Share": 55.96,
       "nakamoto": 3,
@@ -158,7 +158,7 @@
       "evenShare": 12.5
     },
     "blockTime": {
-      "samples": 277477,
+      "samples": 277497,
       "meanSeconds": 28.65,
       "medianSeconds": 20,
       "p90Seconds": 60,
@@ -196,16 +196,16 @@
         900
       ],
       "buckets": [
-        25931,
-        70423,
+        25939,
+        70428,
         26672,
-        15300,
-        12204,
-        10873,
-        10365,
-        12832,
+        15301,
+        12205,
+        10874,
+        10366,
+        12833,
         9255,
-        8183,
+        8185,
         11149,
         15055,
         44368,
@@ -234,7 +234,7 @@
       {
         "address": "ca08120874f071739d932b24da41cc13299123b3",
         "label": "LewSales-pi3",
-        "blocks": 54443,
+        "blocks": 54447,
         "sharePercent": 19.24,
         "rank": 1,
         "isSelf": false,
@@ -243,7 +243,7 @@
       {
         "address": "2152e6aec996742fb6e52ae1aad87bd44f2ccc91",
         "label": "LewSales-2",
-        "blocks": 52661,
+        "blocks": 52664,
         "sharePercent": 18.61,
         "rank": 2,
         "isSelf": true,
@@ -251,7 +251,7 @@
       },
       {
         "address": "81b835c16e6da6152b4d9ebd7e55162f762767a1",
-        "blocks": 51270,
+        "blocks": 51275,
         "sharePercent": 18.12,
         "rank": 3,
         "isSelf": false,
@@ -259,7 +259,7 @@
       },
       {
         "address": "8a499c81cb6a8106933f66a6cfdd6ea6439575e3",
-        "blocks": 50797,
+        "blocks": 50801,
         "sharePercent": 17.95,
         "rank": 4,
         "isSelf": false,
@@ -267,7 +267,7 @@
       },
       {
         "address": "7ac8355c0ed1b6404da1ce7fe87a23394bab8056",
-        "blocks": 50034,
+        "blocks": 50038,
         "sharePercent": 17.68,
         "rank": 5,
         "isSelf": false,
@@ -303,9 +303,9 @@
   "race": {
     "windowSeconds": 3600,
     "built": 252,
-    "retries": 10,
+    "retries": 11,
     "lost": {
-      "txAlreadyFinalized": 37,
+      "txAlreadyFinalized": 40,
       "behindFinalizedHead": 0,
       "blockNumberMismatch": 0
     }
@@ -316,12 +316,12 @@
       {
         "label": "Latency",
         "value": 100,
-        "why": "cycle p50 184ms vs a 1000ms budget"
+        "why": "cycle p50 192ms vs a 1000ms budget"
       },
       {
         "label": "Race health",
-        "value": 85,
-        "why": "37 of 252 builds rejected locally"
+        "value": 84,
+        "why": "40 of 252 builds rejected locally"
       },
       {
         "label": "Win rate",
@@ -342,30 +342,30 @@
   "latency": {
     "headFetchMinMs": 0,
     "headFetchP50Ms": 0,
-    "headFetchP95Ms": 169,
-    "cycleP50Ms": 184,
-    "cycleP95Ms": 457,
+    "headFetchP95Ms": 132,
+    "cycleP50Ms": 192,
+    "cycleP95Ms": 424,
     "stages": {
       "headFetch": 0,
-      "blockProduction": 172,
-      "mempoolTx": 127,
-      "mempoolBlocks": 144,
+      "blockProduction": 178,
+      "mempoolTx": 126,
+      "mempoolBlocks": 145,
       "submit": 178,
-      "timePayload": 180,
+      "timePayload": 178,
       "rewardTransfers": 0
     },
-    "samples": 118523
+    "samples": 119086
   },
   "clock": {
     "synced": true,
     "source": "time.windows.com",
     "stratum": 5,
-    "offsetMs": 21.9,
+    "offsetMs": 25.3,
     "offsetAgainst": "time.windows.com",
     "rootDispersionMs": 257,
     "pollIntervalSeconds": 32768,
     "lastSyncAt": "2026-12-04T14:51:02Z",
-    "checkedAt": "2026-12-04T17:08:39Z"
+    "checkedAt": "2026-12-04T17:19:39Z"
   },
   "localProducers": [
     {
@@ -376,13 +376,13 @@
       "restartCount": 0,
       "startedAt": "2026-12-04T00:01:35.237188874Z",
       "windowSeconds": 3600,
-      "builds": 246,
-      "retries": 10,
-      "validationFailures": 35,
-      "rejected": 35,
+      "builds": 245,
+      "retries": 11,
+      "validationFailures": 38,
+      "rejected": 38,
       "timePayloadP50Ms": 200,
       "timePayloadP95Ms": 307,
-      "lastBuildAt": "2026-12-04T17:15:39Z",
+      "lastBuildAt": "2026-12-04T17:20:57Z",
       "heights": {
         "columns": [
           "n",
@@ -393,206 +393,6 @@
           "timePayloadMs"
         ],
         "rows": [
-          [
-            860045,
-            1796400941620,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            860046,
-            1796400946373,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            860047,
-            1796400979288,
-            0,
-            0,
-            0,
-            224
-          ],
-          [
-            860048,
-            1796400984138,
-            0,
-            0,
-            0,
-            115
-          ],
-          [
-            860049,
-            1796400994852,
-            0,
-            0,
-            0,
-            200
-          ],
-          [
-            860050,
-            1796401025265,
-            0,
-            0,
-            0,
-            207
-          ],
-          [
-            860051,
-            1796401028191,
-            0,
-            1,
-            1,
-            null
-          ],
-          [
-            860052,
-            1796401040327,
-            0,
-            0,
-            0,
-            219
-          ],
-          [
-            860053,
-            1796401070827,
-            0,
-            0,
-            0,
-            192
-          ],
-          [
-            860054,
-            1796401076253,
-            0,
-            0,
-            0,
-            177
-          ],
-          [
-            860055,
-            1796401080937,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            860056,
-            1796401087556,
-            0,
-            0,
-            0,
-            176
-          ],
-          [
-            860057,
-            1796401117286,
-            0,
-            0,
-            0,
-            184
-          ],
-          [
-            860058,
-            1796401125940,
-            0,
-            0,
-            0,
-            180
-          ],
-          [
-            860059,
-            1796401133812,
-            0,
-            0,
-            0,
-            190
-          ],
-          [
-            860060,
-            1796401167867,
-            0,
-            0,
-            0,
-            182
-          ],
-          [
-            860061,
-            1796401179930,
-            0,
-            0,
-            0,
-            175
-          ],
-          [
-            860062,
-            1796401183888,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            860063,
-            1796401211797,
-            0,
-            0,
-            0,
-            286
-          ],
-          [
-            860064,
-            1796401217947,
-            0,
-            0,
-            0,
-            187
-          ],
-          [
-            860065,
-            1796401223453,
-            0,
-            0,
-            0,
-            188
-          ],
-          [
-            860066,
-            1796401229008,
-            0,
-            0,
-            0,
-            174
-          ],
-          [
-            860067,
-            1796401265110,
-            0,
-            0,
-            0,
-            277
-          ],
-          [
-            860068,
-            1796401269889,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            860069,
-            1796401274882,
-            0,
-            0,
-            0,
-            null
-          ],
           [
             860070,
             1796401316129,
@@ -2128,6 +1928,190 @@
             1,
             1,
             null
+          ],
+          [
+            860262,
+            1796404570144,
+            0,
+            0,
+            0,
+            174
+          ],
+          [
+            860263,
+            1796404576157,
+            0,
+            0,
+            0,
+            238
+          ],
+          [
+            860264,
+            1796404578918,
+            0,
+            1,
+            1,
+            null
+          ],
+          [
+            860265,
+            1796404588175,
+            0,
+            0,
+            0,
+            194
+          ],
+          [
+            860266,
+            1796404595136,
+            0,
+            0,
+            0,
+            189
+          ],
+          [
+            860267,
+            1796404624232,
+            0,
+            0,
+            0,
+            220
+          ],
+          [
+            860268,
+            1796404627093,
+            0,
+            1,
+            1,
+            null
+          ],
+          [
+            860269,
+            1796404645556,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            860270,
+            1796404680915,
+            0,
+            0,
+            0,
+            217
+          ],
+          [
+            860271,
+            1796404688787,
+            0,
+            0,
+            0,
+            214
+          ],
+          [
+            860272,
+            1796404693640,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            860273,
+            1796404698101,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            860274,
+            1796404734003,
+            0,
+            0,
+            0,
+            176
+          ],
+          [
+            860275,
+            1796404751831,
+            0,
+            0,
+            0,
+            179
+          ],
+          [
+            860276,
+            1796404753687,
+            0,
+            1,
+            1,
+            null
+          ],
+          [
+            860277,
+            1796404795293,
+            0,
+            0,
+            0,
+            186
+          ],
+          [
+            860278,
+            1796404799273,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            860279,
+            1796404807184,
+            0,
+            0,
+            0,
+            198
+          ],
+          [
+            860280,
+            1796404815387,
+            0,
+            0,
+            0,
+            178
+          ],
+          [
+            860281,
+            1796404820809,
+            0,
+            0,
+            0,
+            193
+          ],
+          [
+            860282,
+            1796404848796,
+            0,
+            0,
+            0,
+            168
+          ],
+          [
+            860283,
+            1796404851257,
+            1,
+            1,
+            1,
+            null
+          ],
+          [
+            860284,
+            1796404857875,
+            0,
+            0,
+            0,
+            194
           ]
         ]
       }
@@ -2140,12 +2124,12 @@
       "restartCount": 0,
       "startedAt": "2026-12-04T00:01:13.968880753Z",
       "windowSeconds": 3600,
-      "builds": 480,
+      "builds": 432,
       "retries": 3,
-      "validationFailures": 50,
-      "rejected": 50,
-      "timePayloadP50Ms": 294,
-      "timePayloadP95Ms": 425,
+      "validationFailures": 43,
+      "rejected": 43,
+      "timePayloadP50Ms": 297,
+      "timePayloadP95Ms": 429,
       "lastBuildAt": "2026-12-04T17:14:13Z",
       "heights": {
         "columns": [
@@ -5048,12 +5032,12 @@
       "restartCount": 0,
       "startedAt": "2026-12-04T00:00:48.554706989Z",
       "windowSeconds": 3600,
-      "builds": 469,
-      "retries": 11,
-      "validationFailures": 47,
-      "rejected": 47,
-      "timePayloadP50Ms": 300,
-      "timePayloadP95Ms": 426,
+      "builds": 427,
+      "retries": 9,
+      "validationFailures": 44,
+      "rejected": 44,
+      "timePayloadP50Ms": 298,
+      "timePayloadP95Ms": 423,
       "lastBuildAt": "2026-12-04T17:14:13Z",
       "heights": {
         "columns": [
@@ -7956,13 +7940,13 @@
       "restartCount": 0,
       "startedAt": "2026-12-04T00:00:17.669170953Z",
       "windowSeconds": 3600,
-      "builds": 245,
-      "retries": 9,
-      "validationFailures": 34,
-      "rejected": 35,
-      "timePayloadP50Ms": 203,
-      "timePayloadP95Ms": 291,
-      "lastBuildAt": "2026-12-04T17:15:35Z",
+      "builds": 246,
+      "retries": 12,
+      "validationFailures": 37,
+      "rejected": 38,
+      "timePayloadP50Ms": 198,
+      "timePayloadP95Ms": 292,
+      "lastBuildAt": "2026-12-04T17:21:47Z",
       "heights": {
         "columns": [
           "n",
@@ -7973,190 +7957,6 @@
           "timePayloadMs"
         ],
         "rows": [
-          [
-            860047,
-            1796400977857,
-            0,
-            0,
-            0,
-            265
-          ],
-          [
-            860048,
-            1796400984756,
-            0,
-            0,
-            0,
-            126
-          ],
-          [
-            860049,
-            1796400994708,
-            0,
-            0,
-            0,
-            264
-          ],
-          [
-            860050,
-            1796401025011,
-            0,
-            0,
-            0,
-            233
-          ],
-          [
-            860051,
-            1796401028450,
-            0,
-            1,
-            1,
-            null
-          ],
-          [
-            860052,
-            1796401040173,
-            0,
-            0,
-            0,
-            174
-          ],
-          [
-            860053,
-            1796401044481,
-            0,
-            1,
-            1,
-            null
-          ],
-          [
-            860054,
-            1796401075478,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            860055,
-            1796401079214,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            860056,
-            1796401085168,
-            0,
-            0,
-            0,
-            231
-          ],
-          [
-            860057,
-            1796401117077,
-            0,
-            0,
-            0,
-            232
-          ],
-          [
-            860058,
-            1796401125400,
-            0,
-            0,
-            0,
-            162
-          ],
-          [
-            860059,
-            1796401134037,
-            0,
-            0,
-            0,
-            204
-          ],
-          [
-            860060,
-            1796401167567,
-            0,
-            0,
-            0,
-            285
-          ],
-          [
-            860061,
-            1796401179937,
-            0,
-            0,
-            0,
-            183
-          ],
-          [
-            860062,
-            1796401184115,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            860063,
-            1796401211790,
-            0,
-            0,
-            0,
-            256
-          ],
-          [
-            860064,
-            1796401214631,
-            0,
-            1,
-            1,
-            null
-          ],
-          [
-            860065,
-            1796401223007,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            860066,
-            1796401228236,
-            0,
-            0,
-            0,
-            176
-          ],
-          [
-            860067,
-            1796401265180,
-            0,
-            0,
-            0,
-            232
-          ],
-          [
-            860068,
-            1796401270201,
-            0,
-            0,
-            0,
-            102
-          ],
-          [
-            860069,
-            1796401274697,
-            0,
-            0,
-            0,
-            null
-          ],
           [
             860070,
             1796401314341,
@@ -9684,6 +9484,214 @@
             0,
             0,
             184
+          ],
+          [
+            860261,
+            1796404563866,
+            0,
+            0,
+            0,
+            191
+          ],
+          [
+            860262,
+            1796404570271,
+            0,
+            0,
+            0,
+            183
+          ],
+          [
+            860263,
+            1796404574958,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            860264,
+            1796404578913,
+            1,
+            1,
+            1,
+            null
+          ],
+          [
+            860265,
+            1796404588101,
+            0,
+            0,
+            0,
+            202
+          ],
+          [
+            860266,
+            1796404594741,
+            0,
+            0,
+            0,
+            182
+          ],
+          [
+            860267,
+            1796404624288,
+            0,
+            0,
+            0,
+            165
+          ],
+          [
+            860268,
+            1796404626681,
+            0,
+            1,
+            1,
+            null
+          ],
+          [
+            860269,
+            1796404645556,
+            0,
+            0,
+            0,
+            135
+          ],
+          [
+            860270,
+            1796404680925,
+            0,
+            0,
+            0,
+            227
+          ],
+          [
+            860271,
+            1796404687611,
+            0,
+            0,
+            0,
+            178
+          ],
+          [
+            860272,
+            1796404692456,
+            0,
+            0,
+            0,
+            187
+          ],
+          [
+            860273,
+            1796404697713,
+            0,
+            0,
+            0,
+            189
+          ],
+          [
+            860274,
+            1796404733727,
+            0,
+            0,
+            0,
+            205
+          ],
+          [
+            860275,
+            1796404750818,
+            0,
+            0,
+            0,
+            187
+          ],
+          [
+            860276,
+            1796404756844,
+            0,
+            0,
+            0,
+            180
+          ],
+          [
+            860277,
+            1796404794979,
+            0,
+            0,
+            0,
+            230
+          ],
+          [
+            860278,
+            1796404797871,
+            0,
+            1,
+            1,
+            125
+          ],
+          [
+            860279,
+            1796404806437,
+            1,
+            1,
+            1,
+            183
+          ],
+          [
+            860280,
+            1796404812181,
+            0,
+            1,
+            1,
+            180
+          ],
+          [
+            860281,
+            1796404819931,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            860282,
+            1796404848714,
+            0,
+            0,
+            0,
+            292
+          ],
+          [
+            860283,
+            1796404851260,
+            1,
+            1,
+            1,
+            null
+          ],
+          [
+            860284,
+            1796404857362,
+            0,
+            0,
+            0,
+            159
+          ],
+          [
+            860285,
+            1796404904737,
+            0,
+            0,
+            0,
+            183
+          ],
+          [
+            860286,
+            1796404907071,
+            0,
+            0,
+            0,
+            null
           ]
         ]
       }
@@ -9843,8 +9851,8 @@
       },
       {
         "day": "2026-12-04",
-        "blocks": 793,
-        "earned": 39650.3736
+        "blocks": 798,
+        "earned": 39900.3761
       }
     ],
     "retainDays": 30
@@ -11024,9 +11032,9 @@
       {
         "t": 1796403600000,
         "observed": true,
-        "chainBlocks": 51,
-        "wins": 9,
-        "sharePercent": 17.6
+        "chainBlocks": 75,
+        "wins": 14,
+        "sharePercent": 18.7
       }
     ],
     "observedHours": 169,
@@ -11043,7 +11051,7 @@
         "address": "ca08120874f071739d932b24da41cc13299123b3",
         "label": "LewSales-pi3",
         "url": "https://explore.xyo.network/xl1/sequence/address/ca08120874f071739d932b24da41cc13299123b3",
-        "blocks": 7728,
+        "blocks": 7732,
         "previousBlocks": 5288,
         "sharePercent": 18.94,
         "previousSharePercent": 17.87,
@@ -11053,7 +11061,7 @@
         "address": "2152e6aec996742fb6e52ae1aad87bd44f2ccc91",
         "label": "LewSales-2",
         "url": "https://explore.xyo.network/xl1/sequence/address/2152e6aec996742fb6e52ae1aad87bd44f2ccc91",
-        "blocks": 7609,
+        "blocks": 7612,
         "previousBlocks": 5219,
         "sharePercent": 18.65,
         "previousSharePercent": 17.63,
@@ -11062,7 +11070,7 @@
       {
         "address": "8a499c81cb6a8106933f66a6cfdd6ea6439575e3",
         "url": "https://explore.xyo.network/xl1/sequence/address/8a499c81cb6a8106933f66a6cfdd6ea6439575e3",
-        "blocks": 8488,
+        "blocks": 8492,
         "previousBlocks": 6341,
         "sharePercent": 20.8,
         "previousSharePercent": 21.42,
@@ -11071,16 +11079,16 @@
       {
         "address": "81b835c16e6da6152b4d9ebd7e55162f762767a1",
         "url": "https://explore.xyo.network/xl1/sequence/address/81b835c16e6da6152b4d9ebd7e55162f762767a1",
-        "blocks": 8484,
+        "blocks": 8489,
         "previousBlocks": 6342,
         "sharePercent": 20.79,
         "previousSharePercent": 21.43,
-        "deltaPercent": -0.64
+        "deltaPercent": -0.63
       },
       {
         "address": "7ac8355c0ed1b6404da1ce7fe87a23394bab8056",
         "url": "https://explore.xyo.network/xl1/sequence/address/7ac8355c0ed1b6404da1ce7fe87a23394bab8056",
-        "blocks": 8496,
+        "blocks": 8500,
         "previousBlocks": 6407,
         "sharePercent": 20.82,
         "previousSharePercent": 21.65,
@@ -11105,19 +11113,19 @@
     "perBlock": {
       "xl1": "50",
       "source": "recorded",
-      "block": 860272,
+      "block": 860289,
       "ofTotalXl1": "500"
     },
     "nextStep": {
       "atBlock": 1000000,
-      "blocksAway": 139726,
+      "blocksAway": 139706,
       "xl1": "47.5",
       "basis": "protocol schedule (xl1-cli 5.6.2); Sequence history has not always followed it",
       "status": "projection"
     },
     "recorded": {
-      "xl1": "2099000",
-      "blocks": 41980,
+      "xl1": "2099150",
+      "blocks": 41983,
       "since": 669331
     },
     "inScanRecorded": {
@@ -11130,10 +11138,10 @@
       "discrepancy": "history found 10681 own blocks where the live scan counted 10683"
     },
     "fees": {
-      "xl1": "8.8537386"
+      "xl1": "8.8550161"
     },
     "earned": {
-      "xl1": "2633050",
+      "xl1": "2633200",
       "scope": "since scanning began",
       "from": 577263,
       "recordedShare": 100
@@ -11152,15 +11160,15 @@
       }
     },
     "lifetime": {
-      "blocks": 52661,
-      "liveCounterBlocks": 52663,
-      "earnedXl1": "2633050",
-      "recordedXl1": "2633050",
-      "feesXl1": "9.5404027",
+      "blocks": 52664,
+      "liveCounterBlocks": 52666,
+      "earnedXl1": "2633200",
+      "recordedXl1": "2633200",
+      "feesXl1": "9.5416802",
       "unrecordedBlocks": 0,
       "firstBlock": 580121,
       "basis": "chain records from block 1",
-      "attributedXl1": "2633050"
+      "attributedXl1": "2633200"
     },
     "evidence": {
       "blockFile": "https://blocks.sequence.xyo.space/block/number/{n}.json",
