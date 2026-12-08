@@ -1,44 +1,44 @@
 {
   "schema": 1,
   "label": "windows",
-  "generatedAt": "2026-12-08T04:44:18.717Z",
-  "status": "degraded",
-  "problemCount": 1,
+  "generatedAt": "2026-12-08T04:49:17.814Z",
+  "status": "ok",
+  "problemCount": 0,
   "standing": {
     "ok": true,
     "source": "https://oxyon.io/api/xl1/v1/sequence/producer/2152e6aec996742fb6e52ae1aad87bd44f2ccc91",
-    "generatedAt": "2026-12-08T04:43:35.903Z",
+    "generatedAt": "2026-12-08T04:48:41.633Z",
     "isProducer": true,
     "windows": {
       "1h": {
         "blocks": 27,
-        "total": 256,
-        "sharePercent": 10.55,
+        "total": 257,
+        "sharePercent": 10.51,
         "rank": 4,
         "of": 5
       },
       "24h": {
         "blocks": 1091,
-        "total": 5982,
-        "sharePercent": 18.24,
+        "total": 5985,
+        "sharePercent": 18.23,
         "rank": 5,
         "of": 5
       },
       "7d": {
-        "blocks": 8093,
-        "total": 43383,
+        "blocks": 8097,
+        "total": 43408,
         "sharePercent": 18.65,
         "rank": 5,
         "of": 5
       }
     },
     "lastWin": {
-      "n": 881658,
-      "at": "2026-12-08T04:42:54.233Z"
+      "n": 881682,
+      "at": "2026-12-08T04:48:13.853Z"
     },
-    "meanGapMs": 77295,
+    "meanGapMs": 77051,
     "streak": 0,
-    "polledAt": "2026-12-08T04:43:35.783Z"
+    "polledAt": "2026-12-08T04:48:41.505Z"
   },
   "software": {
     "cli": "5.8.6",
@@ -47,24 +47,24 @@
     "dashboard": "2.6.1",
     "interval": 500,
     "role": "producer-rest",
-    "producerStartedAt": "2026-12-08T04:41:37.213275942Z"
+    "producerStartedAt": "2026-12-08T04:45:37.213100609Z"
   },
   "host": {
     "platform": "windows",
     "uptimeHours": 0,
     "cpuCount": 16,
-    "cpuPercent": 0,
+    "cpuPercent": 39,
     "load1": null,
     "cpuTempC": null,
     "throttle": null,
-    "memoryPercent": 71,
+    "memoryPercent": 66,
     "swapPercent": 0,
     "diskPercent": 91,
     "os": {
       "updates": 1,
       "securityUpdates": 0,
-      "rebootRequired": true,
-      "checkedHoursAgo": 0.2
+      "rebootRequired": false,
+      "checkedHoursAgo": 0
     }
   },
   "onThisHost": [
@@ -75,7 +75,7 @@
       "cli": "5.8.6",
       "interval": 500,
       "role": "producer-rest",
-      "startedAt": "2026-12-08T04:41:37.213275942Z",
+      "startedAt": "2026-12-08T04:45:37.213100609Z",
       "health": "running"
     },
     {
@@ -85,7 +85,7 @@
       "cli": "5.8.6",
       "interval": 500,
       "role": "producer-rest",
-      "startedAt": "2026-12-08T04:41:37.206167423Z",
+      "startedAt": "2026-12-08T04:45:37.215489909Z",
       "health": "running"
     },
     {
@@ -95,7 +95,7 @@
       "cli": "5.8.6",
       "interval": 400,
       "role": "producer-rest",
-      "startedAt": "2026-12-08T04:41:37.209275995Z",
+      "startedAt": "2026-12-08T04:45:37.220733759Z",
       "health": "running"
     },
     {
@@ -105,7 +105,7 @@
       "cli": "5.8.6",
       "interval": 400,
       "role": "producer-rest",
-      "startedAt": "2026-12-08T04:41:37.211089032Z",
+      "startedAt": "2026-12-08T04:45:37.222521157Z",
       "health": "running"
     }
   ],
@@ -113,8 +113,8 @@
     "network": "sequence",
     "networkName": "Sequence",
     "chainId": "4b43a753c8024c0e5000e8ac948ac0063ac624bc",
-    "currentBlock": 881662,
-    "finalizedBlock": 881662,
+    "currentBlock": 881687,
+    "finalizedBlock": 881687,
     "finalizationLag": 0,
     "explorerUrl": "https://explore.xyo.network/xl1/sequence"
   },
@@ -125,23 +125,23 @@
     "producers": 8,
     "sharePercent": 18.6,
     "blocks": {
-      "total": 56606,
-      "today": 977,
-      "week": 7941,
-      "day24h": 1088,
+      "total": 56611,
+      "today": 982,
+      "week": 7946,
+      "day24h": 1086,
       "day24hComplete": true
     },
-    "lastBlock": 881658,
-    "lastBlockUrl": "https://explore.xyo.network/xl1/sequence/block/number/881658",
-    "blocksSinceLast": 4,
-    "rewardXl1": "2,830,416.3848",
+    "lastBlock": 881687,
+    "lastBlockUrl": "https://explore.xyo.network/xl1/sequence/block/number/881687",
+    "blocksSinceLast": 0,
+    "rewardXl1": "2,830,666.3869",
     "rewardAddressUrl": "https://explore.xyo.network/xl1/sequence/address/2152e6aec996742fb6e52ae1aad87bd44f2ccc91"
   },
   "network": {
     "observed": {
-      "blocks": 304410,
+      "blocks": 304435,
       "fromBlock": 577263,
-      "toBlock": 881662,
+      "toBlock": 881687,
       "since": "2026-08-30T19:02:45.136Z",
       "behind": 0,
       "daysStored": 35,
@@ -150,7 +150,7 @@
     },
     "concentration": {
       "producers": 8,
-      "blocks": 304410,
+      "blocks": 304435,
       "leaderShare": 19.19,
       "top3Share": 56.1,
       "nakamoto": 3,
@@ -158,7 +158,7 @@
       "evenShare": 12.5
     },
     "blockTime": {
-      "samples": 298865,
+      "samples": 298890,
       "meanSeconds": 27.6,
       "medianSeconds": 15,
       "p90Seconds": 60,
@@ -196,13 +196,13 @@
         900
       ],
       "buckets": [
-        33087,
-        76587,
-        28312,
+        33097,
+        76593,
+        28314,
         16337,
-        13024,
-        11799,
-        11567,
+        13025,
+        11801,
+        11571,
         13742,
         9844,
         8519,
@@ -234,7 +234,7 @@
       {
         "address": "ca08120874f071739d932b24da41cc13299123b3",
         "label": "LewSales-pi3",
-        "blocks": 58428,
+        "blocks": 58431,
         "sharePercent": 19.19,
         "rank": 1,
         "isSelf": false,
@@ -243,7 +243,7 @@
       {
         "address": "2152e6aec996742fb6e52ae1aad87bd44f2ccc91",
         "label": "LewSales-2",
-        "blocks": 56606,
+        "blocks": 56611,
         "sharePercent": 18.6,
         "rank": 2,
         "isSelf": true,
@@ -251,7 +251,7 @@
       },
       {
         "address": "81b835c16e6da6152b4d9ebd7e55162f762767a1",
-        "blocks": 55736,
+        "blocks": 55741,
         "sharePercent": 18.31,
         "rank": 3,
         "isSelf": false,
@@ -259,7 +259,7 @@
       },
       {
         "address": "8a499c81cb6a8106933f66a6cfdd6ea6439575e3",
-        "blocks": 55284,
+        "blocks": 55290,
         "sharePercent": 18.16,
         "rank": 4,
         "isSelf": false,
@@ -267,7 +267,7 @@
       },
       {
         "address": "7ac8355c0ed1b6404da1ce7fe87a23394bab8056",
-        "blocks": 54539,
+        "blocks": 54545,
         "sharePercent": 17.92,
         "rank": 5,
         "isSelf": false,
@@ -302,26 +302,26 @@
   },
   "race": {
     "windowSeconds": 3600,
-    "built": 162,
-    "retries": 3,
+    "built": 161,
+    "retries": 2,
     "lost": {
-      "txAlreadyFinalized": 15,
-      "behindFinalizedHead": 3,
+      "txAlreadyFinalized": 13,
+      "behindFinalizedHead": 2,
       "blockNumberMismatch": 0
     }
   },
   "operations": {
-    "score": 97,
+    "score": 98,
     "components": [
       {
         "label": "Latency",
         "value": 100,
-        "why": "cycle p50 185ms vs a 1000ms budget"
+        "why": "cycle p50 177ms vs a 1000ms budget"
       },
       {
         "label": "Race health",
-        "value": 89,
-        "why": "18 of 162 builds rejected locally"
+        "value": 91,
+        "why": "15 of 161 builds rejected locally"
       },
       {
         "label": "Win rate",
@@ -336,25 +336,25 @@
     ],
     "bottleneck": {
       "key": "mempool",
-      "text": "Stale mempool data caused 83% of rejected candidates."
+      "text": "Stale mempool data caused 87% of rejected candidates."
     }
   },
   "latency": {
     "headFetchMinMs": 0,
     "headFetchP50Ms": 0,
-    "headFetchP95Ms": 115,
-    "cycleP50Ms": 185,
-    "cycleP95Ms": 611,
+    "headFetchP95Ms": 79,
+    "cycleP50Ms": 177,
+    "cycleP95Ms": 385,
     "stages": {
       "headFetch": 0,
       "blockProduction": 169,
-      "mempoolTx": 124,
-      "mempoolBlocks": 143,
-      "submit": 180,
-      "timePayload": 187,
-      "rewardTransfers": 1
+      "mempoolTx": 122,
+      "mempoolBlocks": 138,
+      "submit": 169,
+      "timePayload": 76,
+      "rewardTransfers": 0
     },
-    "samples": 191
+    "samples": 332
   },
   "clock": {
     "synced": false,
@@ -373,15 +373,15 @@
       "rewardAddress": "2152e6aec996742fb6e52ae1aad87bd44f2ccc91",
       "running": true,
       "restartCount": 0,
-      "startedAt": "2026-12-08T04:41:37.213275942Z",
+      "startedAt": "2026-12-08T04:45:37.213100609Z",
       "windowSeconds": 3600,
-      "builds": 156,
+      "builds": 155,
       "retries": 3,
-      "validationFailures": 15,
-      "rejected": 18,
+      "validationFailures": 14,
+      "rejected": 16,
       "timePayloadP50Ms": 207,
-      "timePayloadP95Ms": 653,
-      "lastBuildAt": "2026-12-08T04:41:57Z",
+      "timePayloadP95Ms": 393,
+      "lastBuildAt": "2026-12-08T04:48:04Z",
       "heights": {
         "columns": [
           "n",
@@ -393,180 +393,12 @@
         ],
         "rows": [
           [
-            881398,
-            1796701358278,
-            0,
-            0,
-            0,
-            276
-          ],
-          [
-            881399,
-            1796701375177,
-            0,
-            0,
-            0,
-            187
-          ],
-          [
-            881400,
-            1796701387777,
-            0,
-            0,
-            0,
-            211
-          ],
-          [
-            881401,
-            1796701393875,
-            0,
-            0,
-            0,
-            191
-          ],
-          [
-            881402,
-            1796701398687,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            881403,
-            1796701403181,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            881404,
-            1796701517429,
-            0,
-            0,
-            1,
-            100280
-          ],
-          [
-            881411,
-            1796701520163,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            881412,
-            1796701524742,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            881413,
-            1796701557920,
-            0,
-            0,
-            0,
-            225
-          ],
-          [
-            881414,
-            1796701562371,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            881415,
-            1796701568613,
-            0,
-            0,
-            0,
-            270
-          ],
-          [
-            881416,
-            1796701572704,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            881417,
-            1796701610929,
-            0,
-            0,
-            0,
-            183
-          ],
-          [
-            881418,
-            1796701615374,
-            0,
-            0,
-            0,
-            109
-          ],
-          [
-            881419,
-            1796701619174,
-            0,
-            1,
-            1,
-            null
-          ],
-          [
-            881420,
-            1796701656655,
-            0,
-            0,
-            0,
-            1846
-          ],
-          [
-            881421,
-            1796701658405,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            881422,
-            1796701663976,
-            0,
-            0,
-            0,
-            199
-          ],
-          [
-            881423,
-            1796701669455,
-            0,
-            0,
-            0,
-            167
-          ],
-          [
-            881424,
-            1796701672904,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
             881425,
-            1796701676857,
+            1796701703535,
             0,
-            1,
-            1,
-            null
+            0,
+            0,
+            242
           ],
           [
             881426,
@@ -1527,6 +1359,182 @@
             0,
             1,
             995
+          ],
+          [
+            881656,
+            1796704965240,
+            0,
+            0,
+            0,
+            357
+          ],
+          [
+            881657,
+            1796704970265,
+            0,
+            0,
+            0,
+            187
+          ],
+          [
+            881658,
+            1796704974296,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            881659,
+            1796704979911,
+            0,
+            0,
+            0,
+            236
+          ],
+          [
+            881660,
+            1796705013398,
+            0,
+            0,
+            0,
+            201
+          ],
+          [
+            881661,
+            1796705016772,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            881662,
+            1796705022893,
+            0,
+            0,
+            0,
+            175
+          ],
+          [
+            881663,
+            1796705057455,
+            0,
+            0,
+            0,
+            194
+          ],
+          [
+            881664,
+            1796705070905,
+            0,
+            0,
+            0,
+            216
+          ],
+          [
+            881665,
+            1796705074359,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            881666,
+            1796705087582,
+            0,
+            0,
+            0,
+            229
+          ],
+          [
+            881667,
+            1796705090883,
+            0,
+            1,
+            1,
+            null
+          ],
+          [
+            881671,
+            1796705157934,
+            0,
+            0,
+            0,
+            187
+          ],
+          [
+            881672,
+            1796705166885,
+            0,
+            0,
+            0,
+            124
+          ],
+          [
+            881673,
+            1796705169777,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            881674,
+            1796705199603,
+            0,
+            0,
+            0,
+            243
+          ],
+          [
+            881675,
+            1796705203859,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            881676,
+            1796705207831,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            881677,
+            1796705238498,
+            0,
+            0,
+            0,
+            232
+          ],
+          [
+            881678,
+            1796705247036,
+            0,
+            0,
+            0,
+            173
+          ],
+          [
+            881679,
+            1796705251352,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            881680,
+            1796705284991,
+            0,
+            0,
+            0,
+            169
           ]
         ]
       }
@@ -1537,15 +1545,15 @@
       "rewardAddress": "2152e6aec996742fb6e52ae1aad87bd44f2ccc91",
       "running": true,
       "restartCount": 0,
-      "startedAt": "2026-12-08T04:41:37.206167423Z",
+      "startedAt": "2026-12-08T04:45:37.215489909Z",
       "windowSeconds": 3600,
-      "builds": 104,
-      "retries": 1,
-      "validationFailures": 5,
-      "rejected": 8,
-      "timePayloadP50Ms": 264,
+      "builds": 101,
+      "retries": 0,
+      "validationFailures": 4,
+      "rejected": 7,
+      "timePayloadP50Ms": 267,
       "timePayloadP95Ms": 417,
-      "lastBuildAt": "2026-12-08T04:42:09Z",
+      "lastBuildAt": "2026-12-08T04:48:04Z",
       "heights": {
         "columns": [
           "n",
@@ -1556,110 +1564,6 @@
           "timePayloadMs"
         ],
         "rows": [
-          [
-            2331240,
-            1796701387082,
-            0,
-            0,
-            0,
-            372
-          ],
-          [
-            2331241,
-            1796701389993,
-            0,
-            0,
-            0,
-            176
-          ],
-          [
-            2331242,
-            1796701392917,
-            0,
-            0,
-            0,
-            173
-          ],
-          [
-            2331243,
-            1796701396055,
-            1,
-            1,
-            1,
-            240
-          ],
-          [
-            2331244,
-            1796701448608,
-            0,
-            0,
-            0,
-            290
-          ],
-          [
-            2331245,
-            1796701508315,
-            0,
-            0,
-            0,
-            233
-          ],
-          [
-            2331246,
-            1796701518728,
-            0,
-            0,
-            0,
-            318
-          ],
-          [
-            2331247,
-            1796701564251,
-            0,
-            0,
-            0,
-            307
-          ],
-          [
-            2331248,
-            1796701568982,
-            0,
-            0,
-            0,
-            155
-          ],
-          [
-            2331249,
-            1796701628095,
-            0,
-            0,
-            0,
-            241
-          ],
-          [
-            2331250,
-            1796701631146,
-            0,
-            0,
-            0,
-            208
-          ],
-          [
-            2331251,
-            1796701634147,
-            0,
-            1,
-            1,
-            228
-          ],
-          [
-            2331252,
-            1796701687446,
-            0,
-            0,
-            0,
-            299
-          ],
           [
             2331253,
             1796701691189,
@@ -2331,6 +2235,86 @@
             0,
             1,
             407
+          ],
+          [
+            2331394,
+            1796704973087,
+            0,
+            0,
+            0,
+            329
+          ],
+          [
+            2331395,
+            1796704979066,
+            0,
+            0,
+            0,
+            315
+          ],
+          [
+            2331396,
+            1796704988510,
+            0,
+            0,
+            0,
+            258
+          ],
+          [
+            2331397,
+            1796705048660,
+            0,
+            0,
+            0,
+            254
+          ],
+          [
+            2331398,
+            1796705050921,
+            0,
+            0,
+            0,
+            182
+          ],
+          [
+            2331402,
+            1796705169022,
+            0,
+            0,
+            0,
+            398
+          ],
+          [
+            2331403,
+            1796705226207,
+            0,
+            0,
+            0,
+            312
+          ],
+          [
+            2331404,
+            1796705231069,
+            0,
+            0,
+            0,
+            191
+          ],
+          [
+            2331405,
+            1796705276867,
+            0,
+            0,
+            0,
+            392
+          ],
+          [
+            2331406,
+            1796705279372,
+            0,
+            1,
+            1,
+            188
           ]
         ]
       }
@@ -2341,15 +2325,15 @@
       "rewardAddress": "a9304753eade52dd22b1a6fc519b571a4dc2653e",
       "running": true,
       "restartCount": 0,
-      "startedAt": "2026-12-08T04:41:37.209275995Z",
+      "startedAt": "2026-12-08T04:45:37.220733759Z",
       "windowSeconds": 3600,
-      "builds": 107,
+      "builds": 104,
       "retries": 0,
       "validationFailures": 6,
       "rejected": 7,
-      "timePayloadP50Ms": 255,
-      "timePayloadP95Ms": 418,
-      "lastBuildAt": "2026-12-08T04:42:09Z",
+      "timePayloadP50Ms": 262,
+      "timePayloadP95Ms": 420,
+      "lastBuildAt": "2026-12-08T04:48:04Z",
       "heights": {
         "columns": [
           "n",
@@ -2360,110 +2344,6 @@
           "timePayloadMs"
         ],
         "rows": [
-          [
-            2331240,
-            1796701387066,
-            0,
-            0,
-            0,
-            355
-          ],
-          [
-            2331241,
-            1796701389676,
-            0,
-            0,
-            0,
-            161
-          ],
-          [
-            2331242,
-            1796701393312,
-            0,
-            0,
-            0,
-            165
-          ],
-          [
-            2331243,
-            1796701396930,
-            0,
-            0,
-            0,
-            172
-          ],
-          [
-            2331244,
-            1796701448635,
-            0,
-            0,
-            0,
-            228
-          ],
-          [
-            2331245,
-            1796701508455,
-            0,
-            0,
-            0,
-            313
-          ],
-          [
-            2331246,
-            1796701510994,
-            0,
-            1,
-            1,
-            145
-          ],
-          [
-            2331247,
-            1796701564483,
-            0,
-            0,
-            0,
-            370
-          ],
-          [
-            2331248,
-            1796701569093,
-            0,
-            0,
-            0,
-            212
-          ],
-          [
-            2331249,
-            1796701627944,
-            0,
-            0,
-            0,
-            238
-          ],
-          [
-            2331250,
-            1796701631602,
-            0,
-            0,
-            0,
-            236
-          ],
-          [
-            2331251,
-            1796701680866,
-            0,
-            0,
-            0,
-            303
-          ],
-          [
-            2331252,
-            1796701687552,
-            0,
-            0,
-            0,
-            387
-          ],
           [
             2331253,
             1796701690725,
@@ -3135,6 +3015,86 @@
             0,
             1,
             368
+          ],
+          [
+            2331394,
+            1796704973011,
+            0,
+            0,
+            0,
+            299
+          ],
+          [
+            2331395,
+            1796704978634,
+            0,
+            0,
+            0,
+            335
+          ],
+          [
+            2331396,
+            1796704988626,
+            0,
+            0,
+            0,
+            316
+          ],
+          [
+            2331397,
+            1796704990901,
+            0,
+            1,
+            1,
+            140
+          ],
+          [
+            2331398,
+            1796705050917,
+            0,
+            0,
+            0,
+            157
+          ],
+          [
+            2331402,
+            1796705168668,
+            0,
+            0,
+            0,
+            456
+          ],
+          [
+            2331403,
+            1796705226083,
+            0,
+            0,
+            0,
+            304
+          ],
+          [
+            2331404,
+            1796705230874,
+            0,
+            0,
+            0,
+            259
+          ],
+          [
+            2331405,
+            1796705276699,
+            0,
+            0,
+            0,
+            383
+          ],
+          [
+            2331406,
+            1796705284894,
+            0,
+            0,
+            0,
+            389
           ]
         ]
       }
@@ -3145,15 +3105,15 @@
       "rewardAddress": "ca08120874f071739d932b24da41cc13299123b3",
       "running": true,
       "restartCount": 0,
-      "startedAt": "2026-12-08T04:41:37.211089032Z",
+      "startedAt": "2026-12-08T04:45:37.222521157Z",
       "windowSeconds": 3600,
       "builds": 165,
-      "retries": 4,
-      "validationFailures": 21,
-      "rejected": 22,
-      "timePayloadP50Ms": 203,
-      "timePayloadP95Ms": 365,
-      "lastBuildAt": "2026-12-08T04:42:48Z",
+      "retries": 2,
+      "validationFailures": 20,
+      "rejected": 20,
+      "timePayloadP50Ms": 201,
+      "timePayloadP95Ms": 350,
+      "lastBuildAt": "2026-12-08T04:48:08Z",
       "heights": {
         "columns": [
           "n",
@@ -3164,174 +3124,6 @@
           "timePayloadMs"
         ],
         "rows": [
-          [
-            881399,
-            1796701375486,
-            0,
-            0,
-            0,
-            220
-          ],
-          [
-            881400,
-            1796701387798,
-            0,
-            0,
-            0,
-            231
-          ],
-          [
-            881401,
-            1796701393469,
-            0,
-            0,
-            0,
-            173
-          ],
-          [
-            881402,
-            1796701398977,
-            0,
-            0,
-            0,
-            159
-          ],
-          [
-            881403,
-            1796701401803,
-            0,
-            1,
-            1,
-            null
-          ],
-          [
-            881404,
-            1796701507409,
-            0,
-            0,
-            1,
-            90480
-          ],
-          [
-            881410,
-            1796701510634,
-            0,
-            0,
-            0,
-            135
-          ],
-          [
-            881411,
-            1796701519163,
-            0,
-            0,
-            0,
-            196
-          ],
-          [
-            881412,
-            1796701524869,
-            0,
-            0,
-            0,
-            283
-          ],
-          [
-            881413,
-            1796701557924,
-            0,
-            0,
-            0,
-            161
-          ],
-          [
-            881414,
-            1796701560667,
-            0,
-            1,
-            1,
-            null
-          ],
-          [
-            881415,
-            1796701567020,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            881416,
-            1796701571864,
-            1,
-            1,
-            1,
-            null
-          ],
-          [
-            881417,
-            1796701610795,
-            0,
-            0,
-            0,
-            245
-          ],
-          [
-            881418,
-            1796701616050,
-            0,
-            0,
-            0,
-            199
-          ],
-          [
-            881419,
-            1796701619809,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            881420,
-            1796701656666,
-            0,
-            0,
-            0,
-            1425
-          ],
-          [
-            881421,
-            1796701658680,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            881422,
-            1796701664517,
-            0,
-            0,
-            0,
-            218
-          ],
-          [
-            881423,
-            1796701669130,
-            0,
-            0,
-            0,
-            null
-          ],
-          [
-            881424,
-            1796701672742,
-            1,
-            1,
-            1,
-            null
-          ],
           [
             881425,
             1796701703710,
@@ -4315,6 +4107,174 @@
             0,
             0,
             null
+          ],
+          [
+            881658,
+            1796704974850,
+            0,
+            0,
+            0,
+            200
+          ],
+          [
+            881659,
+            1796704980503,
+            0,
+            0,
+            0,
+            192
+          ],
+          [
+            881660,
+            1796704985317,
+            0,
+            1,
+            1,
+            121
+          ],
+          [
+            881661,
+            1796705016799,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            881662,
+            1796705022600,
+            0,
+            0,
+            0,
+            172
+          ],
+          [
+            881663,
+            1796705057480,
+            0,
+            0,
+            0,
+            249
+          ],
+          [
+            881664,
+            1796705061568,
+            0,
+            1,
+            1,
+            null
+          ],
+          [
+            881665,
+            1796705074104,
+            0,
+            0,
+            0,
+            102
+          ],
+          [
+            881666,
+            1796705088266,
+            0,
+            0,
+            0,
+            258
+          ],
+          [
+            881667,
+            1796705090883,
+            0,
+            1,
+            1,
+            null
+          ],
+          [
+            881671,
+            1796705158347,
+            0,
+            0,
+            0,
+            693
+          ],
+          [
+            881672,
+            1796705166679,
+            0,
+            0,
+            0,
+            161
+          ],
+          [
+            881673,
+            1796705170573,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            881674,
+            1796705199648,
+            0,
+            0,
+            0,
+            200
+          ],
+          [
+            881675,
+            1796705203421,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            881676,
+            1796705207841,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            881677,
+            1796705238793,
+            0,
+            0,
+            0,
+            198
+          ],
+          [
+            881678,
+            1796705247688,
+            0,
+            0,
+            0,
+            175
+          ],
+          [
+            881679,
+            1796705251096,
+            0,
+            0,
+            0,
+            null
+          ],
+          [
+            881680,
+            1796705284903,
+            0,
+            0,
+            0,
+            259
+          ],
+          [
+            881681,
+            1796705288319,
+            0,
+            0,
+            0,
+            null
           ]
         ]
       }
@@ -4324,8 +4284,8 @@
     "daily": [
       {
         "day": "2026-11-08",
-        "blocks": 405,
-        "earned": 20250.0353
+        "blocks": 404,
+        "earned": 20200.0352
       },
       {
         "day": "2026-11-09",
@@ -4474,8 +4434,8 @@
       },
       {
         "day": "2026-12-08",
-        "blocks": 211,
-        "earned": 10550.0941
+        "blocks": 214,
+        "earned": 10700.0957
       }
     ],
     "retainDays": 30
@@ -5655,9 +5615,9 @@
       {
         "t": 1796702400000,
         "observed": true,
-        "chainBlocks": 200,
-        "wins": 16,
-        "sharePercent": 8
+        "chainBlocks": 218,
+        "wins": 19,
+        "sharePercent": 8.7
       }
     ],
     "observedHours": 169,
@@ -5674,9 +5634,9 @@
         "address": "ca08120874f071739d932b24da41cc13299123b3",
         "label": "LewSales-pi3",
         "url": "https://explore.xyo.network/xl1/sequence/address/ca08120874f071739d932b24da41cc13299123b3",
-        "blocks": 8042,
+        "blocks": 8045,
         "previousBlocks": 5531,
-        "sharePercent": 18.91,
+        "sharePercent": 18.9,
         "previousSharePercent": 17.16,
         "deltaPercent": 1.75
       },
@@ -5684,7 +5644,7 @@
         "address": "2152e6aec996742fb6e52ae1aad87bd44f2ccc91",
         "label": "LewSales-2",
         "url": "https://explore.xyo.network/xl1/sequence/address/2152e6aec996742fb6e52ae1aad87bd44f2ccc91",
-        "blocks": 7941,
+        "blocks": 7946,
         "previousBlocks": 5453,
         "sharePercent": 18.67,
         "previousSharePercent": 16.91,
@@ -5693,7 +5653,7 @@
       {
         "address": "7ac8355c0ed1b6404da1ce7fe87a23394bab8056",
         "url": "https://explore.xyo.network/xl1/sequence/address/7ac8355c0ed1b6404da1ce7fe87a23394bab8056",
-        "blocks": 8864,
+        "blocks": 8870,
         "previousBlocks": 7089,
         "sharePercent": 20.84,
         "previousSharePercent": 21.99,
@@ -5702,7 +5662,7 @@
       {
         "address": "8a499c81cb6a8106933f66a6cfdd6ea6439575e3",
         "url": "https://explore.xyo.network/xl1/sequence/address/8a499c81cb6a8106933f66a6cfdd6ea6439575e3",
-        "blocks": 8849,
+        "blocks": 8855,
         "previousBlocks": 7084,
         "sharePercent": 20.8,
         "previousSharePercent": 21.97,
@@ -5711,7 +5671,7 @@
       {
         "address": "81b835c16e6da6152b4d9ebd7e55162f762767a1",
         "url": "https://explore.xyo.network/xl1/sequence/address/81b835c16e6da6152b4d9ebd7e55162f762767a1",
-        "blocks": 8842,
+        "blocks": 8847,
         "previousBlocks": 7082,
         "sharePercent": 20.79,
         "previousSharePercent": 21.97,
@@ -5736,19 +5696,19 @@
     "perBlock": {
       "xl1": "50",
       "source": "recorded",
-      "block": 881658,
+      "block": 881687,
       "ofTotalXl1": "500"
     },
     "nextStep": {
       "atBlock": 1000000,
-      "blocksAway": 118338,
+      "blocksAway": 118313,
       "xl1": "47.5",
       "basis": "protocol schedule (xl1-cli 5.6.2); Sequence history has not always followed it",
       "status": "projection"
     },
     "recorded": {
-      "xl1": "2296250",
-      "blocks": 45925,
+      "xl1": "2296500",
+      "blocks": 45930,
       "since": 669331
     },
     "inScanRecorded": {
@@ -5761,10 +5721,10 @@
       "discrepancy": "history found 10681 own blocks where the live scan counted 10683"
     },
     "fees": {
-      "xl1": "10.6237797"
+      "xl1": "10.6259044"
     },
     "earned": {
-      "xl1": "2830300",
+      "xl1": "2830550",
       "scope": "since scanning began",
       "from": 577263,
       "recordedShare": 100
@@ -5783,15 +5743,15 @@
       }
     },
     "lifetime": {
-      "blocks": 56606,
-      "liveCounterBlocks": 56608,
-      "earnedXl1": "2830300",
-      "recordedXl1": "2830300",
-      "feesXl1": "11.3104438",
+      "blocks": 56611,
+      "liveCounterBlocks": 56613,
+      "earnedXl1": "2830550",
+      "recordedXl1": "2830550",
+      "feesXl1": "11.3125685",
       "unrecordedBlocks": 0,
       "firstBlock": 580121,
       "basis": "chain records from block 1",
-      "attributedXl1": "2830300"
+      "attributedXl1": "2830550"
     },
     "evidence": {
       "blockFile": "https://blocks.sequence.xyo.space/block/number/{n}.json",
